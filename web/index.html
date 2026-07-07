@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobi Saya: Bulutangkis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a> | 
+        <a href="#gear">Gear & Equipment</a> | 
+        <a href="#schedule">Jadwal Main</a> |
+        <a href="#mabar-form">Gabung Mabar</a>
+    </nav>
+
+    <hr>
+
+    <section id="home">
+        <h1>Dunia Bulutangkis Saya</h1>
+        <p>Bulutangkis adalah hobi yang sudah saya tekuni sejak kecil. Olahraga ini tidak hanya melatih fisik, tetapi juga <strong>kecepatan berpikir</strong> dan <em>refleks tubuh</em>.</p>
+        <p>Bagi saya, bermain bulutangkis adalah cara terbaik untuk <u>melepas stres</u> setelah seharian belajar. Bagian paling seru adalah saat berhasil melakukan <mark>Smash Kencang</mark> ke area lawan!</p>
+    </section>
+
+    <section id="schedule">
+        <h2>Jadwal Rutin & Lokasi Latihan</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hari</th>
+                    <th>Waktu</th>
+                    <th>Tempat Lapangan (GOR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Senin</td>
+                    <td>19.00 - 21.00 WITA</td>
+                    <td>GOR ARENA 74 MAUMBI</td>
+                </tr>
+                <tr>
+                    <td>Rabu</td>
+                    <td>19.00 - 21.00 WITA</td>
+                    <td>GOR NAUSHAD BADMINTON HALL</td>
+                </tr>
+                <tr>
+                    <td>Sabtu</td>
+                    <td>16.00 - 18.00 WITA</td>
+                    <td>GOR ARENA 74 MAUMBI</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="mabar-form">
+        <h2>Form Pendaftaran Main Bareng (Mabar)</h2>
+        <p>Ingin bergabung main bersama? Silakan isi form di bawah ini!</p>
+        
+        <form id="formPendaftaran">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap:</label><br>
+                <input type="text" id="nama" name="nama" minlength="3" required placeholder="Masukkan nama Anda">
+            </div>
+            <br>
+            
+            <div class="form-group">
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+            </div>
+            <br>
+            
+            <div class="form-group">
+                <label for="lokasi">Pilih Lokasi GOR:</label><br>
+                <select id="lokasi" name="lokasi" required>
+                    <option value="">-- Pilih GOR --</option>
+                    <option value="GOR ARENA 74 MAUMBI">GOR ARENA 74 MAUMBI</option>
+                    <option value="GOR NAUSHAD BADMINTON HALL">GOR NAUSHAD BADMINTON HALL</option>
+                </select>
+            </div>
+            <br>
+
+            <button type="submit">Kirim Pendaftaran</button>
+        </form>
+
+        <div id="statusPesan" style="margin-top: 15px; font-weight: bold; color: green;"></div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
